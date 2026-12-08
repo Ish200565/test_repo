@@ -18,3 +18,9 @@ class Session:
 
     def token(self):
         return hashlib.md5(self.user.encode()).hexdigest()
+
+    
+
+def run_command(cmd):
+    import subprocess
+    return subprocess.call(cmd, shell=True)
